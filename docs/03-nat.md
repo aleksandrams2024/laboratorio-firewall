@@ -18,7 +18,7 @@ Si la regla asociada no se crea sola, añadir en WAN: permitir TCP hacia 10.10.2
 
 ## Detalle de este laboratorio
 
-El equipo de prueba está en la misma red que la WAN. Si la conexión entra pero la respuesta no vuelve, activar "Disable reply-to" en Firewall > Settings > Advanced.
+El equipo de prueba está en la misma red que la WAN. **Antes de probar, marcar "Disable reply-to" en Firewall > Settings > Advanced.** Sin ese ajuste, el móvil recibía `ERR_CONNECTION_RESET` ([error 6](errores.md)). En un firewall con varias salidas a Internet conviene dejarlo como viene.
 
 No abrir puertos en el router de casa: no hace falta y expondría el laboratorio a Internet.
 
@@ -34,10 +34,10 @@ Probado el 31/12/2026 desde el PC Windows donde corren las máquinas, que está 
 
 - [x] `curl -I http://IP_WAN:8080` devuelve la cabecera de Nginx. Antes de aplicar la redirección, la misma prueba agotaba el tiempo de espera
 - [x] La conexión se ve en Live View: primero la redirección (`rdr`), después el permiso de la regla "Web de la DMZ por el 8080"
-- [ ] Repetir la prueba desde otro equipo de casa
+- [x] Desde otro equipo de casa: el móvil, por wifi y sin VPN, abre la página de Nginx. Antes de marcar "Disable reply-to" daba `ERR_CONNECTION_RESET`
 - [ ] Explicar con mis palabras la diferencia entre NAT de salida y redirección de puerto
 
-No hizo falta tocar "Disable reply-to".
+Desde el PC funcionaba con y sin "Disable reply-to"; desde el móvil, solo con el ajuste marcado.
 
 Salida de curl:
 
@@ -51,4 +51,6 @@ Content-Length: 615
 ## Evidencias
 
 - [Regla de NAT](evidencias/fase-3/regla-nat.png)
+- [La web en el móvil a través del NAT](evidencias/fase-3/movil-web-nat.png), con parte de la IP tapada
+- [Ajuste "Disable reply-to"](evidencias/fase-3/ajuste-reply-to.png)
 - [Registro con la redirección](evidencias/fase-3/registro-nat.png), recortado para no mostrar direcciones públicas

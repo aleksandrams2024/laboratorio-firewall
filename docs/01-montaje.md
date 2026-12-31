@@ -26,12 +26,14 @@ Imágenes descargadas el 31/12/2026. El SHA256 calculado en el PC coincide con e
 
 ## OPNsense
 
-1. Descargar la imagen `dvd` de opnsense.org e instalar entrando como usuario `installer`.
-2. En la consola, opción 1: asignar WAN, LAN y OPT1. Comparar las MAC para no confundir las tarjetas.
-3. Opción 2: poner a la LAN la IP 10.10.10.1/24.
-4. Desde cliente-lan, abrir https://10.10.10.1 y cambiar la contraseña de root.
-5. Activar OPT1, llamarla DMZ y darle la IP 10.10.20.1/24.
-6. En la interfaz WAN, desmarcar "Block private networks". Hace falta porque aquí la WAN es la red de casa, que es privada. En una WAN con IP pública se deja marcado.
+1. **Antes de arrancar, desconectar la tarjeta WAN en VMware.** OPNsense viene de fábrica con la IP 192.168.1.1, que puede ser la del router de casa ([error 1](errores.md)).
+2. Descargar la imagen `dvd` de opnsense.org e instalar entrando como usuario `installer`.
+3. En la consola, opción 1: asignar WAN, LAN y OPT1. Comparar las MAC, porque el orden puede no coincidir con el de VMware ([error 2](errores.md)).
+4. Opción 2: poner a la LAN la IP 10.10.10.1/24.
+5. Conectar la tarjeta WAN en VMware.
+6. Desde cliente-lan, abrir https://10.10.10.1 y cambiar la contraseña de root.
+7. Activar OPT1, llamarla DMZ y darle la IP 10.10.20.1/24.
+8. En la interfaz WAN, desmarcar "Block private networks". Hace falta porque aquí la WAN es la red de casa, que es privada. En una WAN con IP pública se deja marcado.
 
 ### Asignación real de las tarjetas
 
@@ -55,13 +57,13 @@ Hechos el 31/12/2026 desde cliente-lan:
 
 ## Netplan
 
-cliente-lan (cambiar `ens33` por la interfaz que muestre `ip a`):
+cliente-lan (`ens160` es la interfaz de este montaje; comprobarla antes con `ip a`):
 
 ```yaml
 network:
   version: 2
   ethernets:
-    ens33:
+    ens160:
       dhcp4: false
       addresses: [10.10.10.10/24]
       routes:

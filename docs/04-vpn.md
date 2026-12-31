@@ -22,6 +22,8 @@ AllowedIPs = 10.10.20.0/24, 10.10.10.0/24
 PersistentKeepalive = 25
 ```
 
+Después de guardarla, encender el interruptor del túnel y comprobar que "Última comunicación" muestra unos segundos ([error 5](errores.md)).
+
 La LAN está en AllowedIPs a propósito: el tráfico llega al firewall y es la regla quien lo bloquea.
 
 ## Reglas
@@ -63,4 +65,4 @@ Al principio la página se quedaba cargando. En OPNsense, el peer aparecía sin 
 - [Túnel activado en el móvil](evidencias/fase-4/movil-tunel.png) y [su estado](evidencias/fase-4/movil-estado.png), con las claves y la IP tapadas
 - [Estado en OPNsense](evidencias/fase-4/opnsense-estado.png)
 - [La web de la DMZ en el móvil](evidencias/fase-4/movil-web-dmz.png) y [la visita en Nginx](evidencias/fase-4/nginx-acceso-vpn.png)
-- [Bloqueo hacia la LAN](evidencias/fase-4/registro-bloqueo-lan.png)
+- [La LAN no carga en el móvil](evidencias/fase-4/movil-lan-bloqueada.png) y [el bloqueo en el registro](evidencias/fase-4/registro-bloqueo-lan.png)

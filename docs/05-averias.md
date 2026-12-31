@@ -14,7 +14,7 @@ Hacer una instantánea de las máquinas, provocar una avería, diagnosticarla co
 
 - Firewall > Log Files > Live View
 - Interfaces > Diagnostics > Packet Capture
-- `sudo tcpdump -ni ens33 port 80`
+- `sudo tcpdump -ni ens160 port 80`
 - `ip route get 10.10.10.10`
 
 ## Comprobación

@@ -29,6 +29,10 @@ Laboratorio propio para aprender a administrar un firewall: segmentación de red
 - [ ] Fase 5: [averías provocadas y resueltas](docs/05-averias.md)
 - [ ] Extra: [equivalencias con Palo Alto](docs/06-palo-alto.md)
 
+## Si algo falla
+
+Los [errores encontrados](docs/errores.md) explican el síntoma, la causa y la solución de cada fallo de este montaje.
+
 ## Comprobar las reglas
 
 ```bash
