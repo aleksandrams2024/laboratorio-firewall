@@ -27,7 +27,7 @@ Laboratorio propio para aprender a administrar un firewall: segmentación de red
 - [x] Fase 3: [publicar un servicio con NAT](docs/03-nat.md)
 - [x] Fase 4: [VPN WireGuard desde el móvil](docs/04-vpn.md)
 - [x] Fase 5: [averías provocadas y resueltas](docs/05-averias.md)
-- [ ] Extra: [equivalencias con Palo Alto](docs/06-palo-alto.md)
+- [x] Extra: [equivalencias con Palo Alto](docs/06-palo-alto.md)
 
 ## Si algo falla
 
