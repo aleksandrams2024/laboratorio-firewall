@@ -38,6 +38,12 @@ Fallos reales de este montaje. Los pasos de cada fase ya están corregidos para 
 - **Causa:** la respuesta no vuelve bien. Por defecto, OPNsense envía las respuestas de la WAN al router (`reply-to`), aunque el móvil esté en esa misma red.
 - **Solución:** marcar "Disable reply-to" en Firewall > Settings > Advanced y guardar.
 
+## 7. Una máquina se queda colgada después de una instantánea
+
+- **Síntoma:** servidor-dmz seguía respondiendo a la web y al ping, pero sus órdenes no terminaban ni con Ctrl+C. Su disco virtual no registraba cambios desde la instantánea.
+- **Causa probable:** el disco se quedó bloqueado al hacer la instantánea con la máquina encendida. A las otras dos no les pasó, y no se ha repetido para confirmarlo.
+- **Solución:** reiniciar la máquina desde VMware. Para evitarlo, apagar las máquinas antes de hacer la instantánea.
+
 ## Cómo buscar un fallo de conexión
 
 1. ¿Llega al firewall? Mirar Firewall > Log Files > Live View y filtrar por la IP de origen.
