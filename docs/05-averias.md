@@ -23,6 +23,7 @@ Hacer una instantánea de las máquinas, mejor con ellas apagadas ([error 7](err
   - Avería 3 de la tabla: [la web publicada no responde](../incidencias/01-nat-a-ip-inexistente.md)
   - Avería 2: [la DMZ llega a la LAN y al firewall](../incidencias/02-reglas-mal-ordenadas.md)
   - Avería 5: [servidor-dmz no resuelve nombres](../incidencias/03-dmz-sin-dns.md)
+  - Prueba añadida: [un solo equipo satura la web](../incidencias/04-saturacion-del-servidor.md)
 - [x] Todo funciona después de arreglarlas: `test-reglas.sh` da 0 fallos en la [LAN](evidencias/fase-5/comprobacion-final-lan.png) y en la [DMZ](evidencias/fase-5/03-dns-arreglado.png), y la web publicada responde 200
 
 Las averías 1 y 4 no se han hecho. Las demás se provocaron y resolvieron en este laboratorio el 31/12/2026.

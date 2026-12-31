@@ -28,7 +28,7 @@ Las reglas son para IPv4. Desactivar la regla IPv6 que viene por defecto en la L
 
 **LAN**
 
-1. **Web de la DMZ:** es el servicio que se quiere ofrecer. Se abre solo el puerto 80 y solo hacia ese servidor.
+1. **Web de la DMZ:** es el servicio que se quiere ofrecer. Se abre solo el puerto 80 y solo hacia ese servidor. Tiene un límite de 300 conexiones por equipo, añadido tras la [incidencia 04](../incidencias/04-saturacion-del-servidor.md).
 2. **SSH solo desde cliente-lan:** es la forma de administrar el servidor. Limitarlo a una máquina reduce quién puede intentarlo.
 3. **Bloquear el resto hacia la DMZ:** sin esta regla, la siguiente dejaría pasar todo, porque `any` también incluye la DMZ. Guarda registro para ver los intentos.
 4. **LAN a Internet:** navegación normal. Va la última porque es la más amplia.
