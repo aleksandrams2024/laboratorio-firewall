@@ -1,0 +1,13 @@
+# La copia de configuración de OPNsense contiene hashes y claves privadas
+config*.xml
+*.conf
+*.key
+*.pem
+*.pcap
+*.pcapng
+
+# Máquinas virtuales
+*.iso
+*.vmdk
+*.vdi
+*.ova
