@@ -24,7 +24,7 @@ Laboratorio propio para aprender a administrar un firewall: segmentación de red
 
 - [x] Fase 1: [montaje de las máquinas y las redes](docs/01-montaje.md)
 - [x] Fase 2: [reglas entre LAN, DMZ e Internet](docs/02-reglas.md)
-- [ ] Fase 3: [publicar un servicio con NAT](docs/03-nat.md)
+- [x] Fase 3: [publicar un servicio con NAT](docs/03-nat.md)
 - [x] Fase 4: [VPN WireGuard desde el móvil](docs/04-vpn.md)
 - [ ] Fase 5: [averías provocadas y resueltas](docs/05-averias.md)
 - [ ] Extra: [equivalencias con Palo Alto](docs/06-palo-alto.md)

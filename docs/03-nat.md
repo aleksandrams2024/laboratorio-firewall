@@ -35,7 +35,7 @@ Probado el 31/12/2026 desde el PC Windows donde corren las máquinas, que está 
 - [x] `curl -I http://IP_WAN:8080` devuelve la cabecera de Nginx. Antes de aplicar la redirección, la misma prueba agotaba el tiempo de espera
 - [x] La conexión se ve en Live View: primero la redirección (`rdr`), después el permiso de la regla "Web de la DMZ por el 8080"
 - [x] Desde otro equipo de casa: el móvil, por wifi y sin VPN, abre la página de Nginx. Antes de marcar "Disable reply-to" daba `ERR_CONNECTION_RESET`
-- [ ] Explicar con mis palabras la diferencia entre NAT de salida y redirección de puerto
+- [x] Explicar con mis palabras qué hace el NAT
 
 Desde el PC funcionaba con y sin "Disable reply-to"; desde el móvil, solo con el ajuste marcado.
 
@@ -47,6 +47,12 @@ Server: nginx/1.28.3 (Ubuntu)
 Content-Type: text/html
 Content-Length: 615
 ```
+
+## Qué hace el NAT, con mis palabras
+
+> Es el filtro que lleva y reenvía peticiones al DMZ.
+
+**Nota:** el NAT es la parte que reenvía: cambia la dirección y el puerto de destino para que la petición llegue a servidor-dmz. Quien filtra, es decir, quien decide si pasa o no, son las reglas del firewall. Esto es la redirección de puerto, de fuera hacia dentro. El NAT de salida hace lo contrario: permite que los equipos internos salgan a Internet con la IP de la WAN.
 
 ## Evidencias
 
