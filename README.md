@@ -28,6 +28,7 @@ Laboratorio propio para aprender a administrar un firewall: segmentación de red
 - [x] Fase 4: [VPN WireGuard desde el móvil](docs/04-vpn.md)
 - [x] Fase 5: [averías provocadas y resueltas](docs/05-averias.md)
 - [x] Extra: [equivalencias con Palo Alto](docs/06-palo-alto.md)
+- [x] Extra: [IDS/IPS con Suricata: detectar y bloquear intrusiones](incidencias/06-ids-ips-con-suricata.md)
 
 ## Si algo falla
 
@@ -44,7 +45,7 @@ El script intenta cada conexión y compara el resultado con lo que debería perm
 
 ## Tecnologías
 
-OPNsense, Ubuntu Server, Netplan, Nginx, WireGuard y Bash.
+OPNsense, Ubuntu Server, Netplan, Nginx, WireGuard, Suricata (IDS/IPS) y Bash.
 
 ## Qué he aprendido
 
