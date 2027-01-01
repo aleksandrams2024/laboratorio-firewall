@@ -49,4 +49,4 @@ OPNsense, Ubuntu Server, Netplan, Nginx, WireGuard, Suricata (IDS/IPS) y Bash.
 
 ## Qué he aprendido
 
-_Pendiente: lo completo al cerrar cada fase._
+He aprendido a separar una red en LAN y DMZ y a permitir solo el tráfico necesario. El orden de las reglas importa: una regla amplia colocada antes de tiempo anula los bloqueos. También he publicado un servicio con NAT, he limitado el acceso por VPN y he visto la diferencia entre detectar un ataque y bloquearlo con Suricata. Para buscar fallos, primero miro los registros del firewall y después sigo el camino del tráfico.
